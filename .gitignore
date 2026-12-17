@@ -1,0 +1,26 @@
+node_modules/
+.expo/
+dist/
+web-build/
+ios/
+android/
+.env
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+npm-debug.*
+.DS_Store
+
+# Play Console key (never commit)
+google-play-service-account.json
+.env*.local
+
+# Extra common ones
+yarn-error.*
+yarn-debug.*
+npm-debug.*
+*.tsbuildinfo
+.metro-health-check*
+coverage/
